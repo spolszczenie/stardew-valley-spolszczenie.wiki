@@ -9,7 +9,11 @@ Link: [stardew valley spolszczenie](http://spolszczeniepobierz.pl/spolszczenie/s
 
 _____
 LiveJournal: http://wordspolszczen.livejournal.com/
+
 Pinterest: https://pl.pinterest.com/wordspolszczeni/
+
 Imgur: http://wordspolszczenie.imgur.com/
+
 Fotosik: http://www.fotosik.pl/u/spolszczenie/albumy
+
 Google+" https://plus.google.com/115103315242441451009?hl=pl
